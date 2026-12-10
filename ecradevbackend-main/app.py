@@ -138,7 +138,7 @@ Built with React.js, Python (Flask), and MySQL, the platform features an interac
             "description": "BloodFlow Africa is a smart blood management platform designed to streamline blood donation, collection, laboratory testing, inventory management, and distribution. The system connects blood banks, hospitals, and donors through an integrated platform featuring real-time blood stock monitoring, smart donor matching, hospital blood requests, blood tracking, reservation and dispatch management, and intelligent demand forecasting to help reduce blood shortages and improve access to safe blood supplies.",
             "technologies": ["React", "CSS", "JavaScript","Python","Flask","MySQL"],
             "github": "https://github.com/Ecra90/bloodflow-africa",
-            "demo": "https://firstanniversary-8yan.vercel.app"
+            "demo": "https://"
         },
         {
             "id": 2,
