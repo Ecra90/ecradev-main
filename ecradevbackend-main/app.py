@@ -119,29 +119,21 @@ def get_projects():
         {
             "id":2,
             "title":"Sacco Parcel Management and TRacking System ",
-            "description:"### SACCO Parcel Tracking & Management System
-
-A comprehensive web-based platform designed to modernize parcel transportation and management operations within SACCOs. The system streamlines parcel registration, customer management, branch administration, payment tracking, and delivery monitoring through an intuitive centralized dashboard.
-
-Built with React.js, Python (Flask), and MySQL, the platform features an interactive vehicle tracking system with map-based location monitoring, vehicle management, parcel tracking, and delivery history. It aims to improve operational efficiency, transparency, and accountability while providing SACCO administrators with better control over transportation and parcel delivery processes.
-
-**Technologies:** React.js, JavaScript, Python, Flask, MySQL, CSS, Leaflet.
- 
-**Status:** Currently in development."
-            "technologies":["React", "JavaScript","Python","Flask","MySQL","CSS","Leaflet"]
-            "github":"https://github.com/Ecra90/sacco-parcel"
+            "description":"A comprehensive web-based platform designed to modernize parcel transportation and management operations within SACCOs. The system streamlines parcel registration, customer management, branch administration, payment tracking, and delivery monitoring through an intuitive centralized dashboard.Built with React.js, Python (Flask), and MySQL, the platform features an interactive vehicle tracking system with map-based location monitoring, vehicle management, parcel tracking, and delivery history. It aims to improve operational efficiency, transparency, and accountability while providing SACCO administrators with better control over transportation.",
+            "technologies":["React","JavaScript","Python","Flask","MySQL","CSS","Leaflet"],
+            "github":"https://github.com/Ecra90/sacco-parcel",
             "demo":"https://"
         },
         {
-            "id": 2,
+            "id": 3,
             "title": "BloodFlow Africa-Smart Blood Bank Management & Donation System",
             "description": "BloodFlow Africa is a smart blood management platform designed to streamline blood donation, collection, laboratory testing, inventory management, and distribution. The system connects blood banks, hospitals, and donors through an integrated platform featuring real-time blood stock monitoring, smart donor matching, hospital blood requests, blood tracking, reservation and dispatch management, and intelligent demand forecasting to help reduce blood shortages and improve access to safe blood supplies.",
-            "technologies": ["React", "CSS", "JavaScript","Python","Flask","MySQL"],
+            "technologies":["React", "CSS", "JavaScript","Python","Flask","MySQL"],
             "github": "https://github.com/Ecra90/bloodflow-africa",
             "demo": "https://"
         },
         {
-            "id": 2,
+            "id": 4,
             "title": "Anniversary Project",
             "description": "A personalized web experience for showcasing memories, achievements and special moments.",
             "technologies": ["React", "CSS", "JavaScript"],
@@ -149,7 +141,15 @@ Built with React.js, Python (Flask), and MySQL, the platform features an interac
             "demo": "https://firstanniversary-8yan.vercel.app"
         },
         {
-            "id": 3,
+            "id": 5,
+            "title": "Online Marketplace & Digital Business Platform",
+            "description": "MtaaMarket is a digital marketplace designed to connect local sellers and customers through a convenient online shopping experience. The platform aims to empower small businesses and entrepreneurs by providing an accessible space to showcase products, reach customers, and grow their businesses. It focuses on simplifying product discovery, online transactions, and digital commerce.",
+            "technologies":["React", "CSS", "JavaScript","Python","Flask","MySQL"],
+            "github": "https://github.com/mtaamarket",
+            "demo": "https://"
+        },
+        {
+            "id": 6,
             "title": "Tennis Project",
             "description": "A tennis-focused web application providing tennis-related information and features.",
             "technologies": ["React", "Flask", "API"],
