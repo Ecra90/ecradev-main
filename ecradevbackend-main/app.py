@@ -122,7 +122,7 @@ def get_projects():
             "description":"A comprehensive web-based platform designed to modernize parcel transportation and management operations within SACCOs. The system streamlines parcel registration, customer management, branch administration, payment tracking, and delivery monitoring through an intuitive centralized dashboard.Built with React.js, Python (Flask), and MySQL, the platform features an interactive vehicle tracking system with map-based location monitoring, vehicle management, parcel tracking, and delivery history. It aims to improve operational efficiency, transparency, and accountability while providing SACCO administrators with better control over transportation.",
             "technologies":["React","JavaScript","Python","Flask","MySQL","CSS","Leaflet"],
             "github":"https://github.com/Ecra90/sacco-parcel",
-            "demo":"https://"
+            "demo":"https://sacco-parcel.vercel.app"
         },
         {
             "id": 3,
