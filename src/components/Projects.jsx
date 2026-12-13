@@ -6,7 +6,7 @@ function Projects() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("https://ecradev-main-zgk5.vercel.app/projects")
+    fetch("https://ecradevbackend-main.vercel.app/api/projects")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Failed to fetch projects");
